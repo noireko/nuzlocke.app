@@ -1,0 +1,57 @@
+name: Publish Nuzlocke Tracker to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: Check FireRed encounters
+        run: node --test src/lib/data/fire-red.test.mjs
+      - name: Install locked dependencies
+        run: |
+          # Use the integrity-checked snapshot from the lockfile, not the latest sprites branch.
+          sprites=$(node -p "require('./package-lock.json').packages['node_modules/pokemon-sprites'].resolved")
+          sed -i "s|github:PokeAPI/sprites|$sprites|g" package.json package-lock.json
+          npm ci --ignore-scripts --no-audit --no-fund
+      - name: Build the Pages site
+        env:
+          PAGES_BASE_PATH: /${{ github.event.repository.name }}
+          NODE_OPTIONS: --max-old-space-size=4096
+        run: node .github/pages-build.mjs
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
