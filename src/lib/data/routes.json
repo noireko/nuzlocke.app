@@ -26448,6 +26448,7 @@
         "tentacool",
         "krabby",
         "horsea",
+        "seadra",
         "magikarp",
         "gyarados"
       ]
@@ -26460,6 +26461,7 @@
         "tentacool",
         "krabby",
         "horsea",
+        "seadra",
         "magikarp",
         "gyarados"
       ]
@@ -26468,6 +26470,7 @@
       "type": "route",
       "name": "Seafoam Islands",
       "encounters": [
+        "zubat",
         "golbat",
         "psyduck",
         "golduck",
@@ -26484,9 +26487,17 @@
       "type": "route",
       "name": "Cinnabar Island",
       "encounters": [
+        "psyduck",
+        "tentacool",
         "seel",
+        "shellder",
+        "krabby",
         "electrode",
         "tangela",
+        "horsea",
+        "seadra",
+        "magikarp",
+        "gyarados",
         "omanyte",
         "kabuto",
         "aerodactyl"
@@ -26543,6 +26554,7 @@
         "krabby",
         "tangela",
         "horsea",
+        "seadra",
         "magikarp",
         "gyarados"
       ]
@@ -26579,6 +26591,7 @@
         "arbok",
         "zubat",
         "golbat",
+        "primeape",
         "machop",
         "machoke",
         "geodude",
@@ -26661,6 +26674,7 @@
         "parasect",
         "psyduck",
         "golduck",
+        "primeape",
         "poliwag",
         "poliwhirl",
         "kadabra",
