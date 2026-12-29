@@ -27065,6 +27065,30 @@
         "mewtwo",
         "wobbuffet"
       ]
+    },
+    {
+      "type": "route",
+      "name": "Kanto (Roaming)",
+      "encounters": [
+        "raikou",
+        "entei",
+        "suicune"
+      ]
+    },
+    {
+      "type": "route",
+      "name": "Navel Rock",
+      "encounters": [
+        "lugia",
+        "ho-oh"
+      ]
+    },
+    {
+      "type": "route",
+      "name": "Birth Island",
+      "encounters": [
+        "deoxys"
+      ]
     }
   ],
   "frlg": [
