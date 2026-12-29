@@ -26772,7 +26772,120 @@
     },
     {
       "type": "route",
-      "name": "Five Island"
+      "name": "Icefall Cave",
+      "encounters": [
+        "zubat",
+        "golbat",
+        "psyduck",
+        "poliwag",
+        "poliwhirl",
+        "tentacool",
+        "tentacruel",
+        "seel",
+        "dewgong",
+        "shellder",
+        "horsea",
+        "seadra",
+        "goldeen",
+        "magikarp",
+        "gyarados",
+        "lapras",
+        "wooper",
+        "swinub",
+        "delibird"
+      ]
+    },
+    {
+      "type": "route",
+      "name": "Five Island",
+      "encounters": [
+        "psyduck",
+        "tentacool",
+        "tentacruel",
+        "shellder",
+        "horsea",
+        "seadra",
+        "magikarp",
+        "gyarados",
+        "hoppip"
+      ]
+    },
+    {
+      "type": "route",
+      "name": "Five Isle Meadow",
+      "encounters": [
+        "pidgey",
+        "pidgeotto",
+        "meowth",
+        "persian",
+        "psyduck",
+        "tentacool",
+        "tentacruel",
+        "horsea",
+        "seadra",
+        "magikarp",
+        "gyarados",
+        "sentret",
+        "hoppip",
+        "qwilfish"
+      ]
+    },
+    {
+      "type": "route",
+      "name": "Memorial Pillar",
+      "encounters": [
+        "psyduck",
+        "tentacool",
+        "tentacruel",
+        "horsea",
+        "seadra",
+        "magikarp",
+        "gyarados",
+        "hoppip",
+        "qwilfish"
+      ]
+    },
+    {
+      "type": "route",
+      "name": "Water Labyrinth",
+      "encounters": [
+        "psyduck",
+        "tentacool",
+        "tentacruel",
+        "horsea",
+        "seadra",
+        "magikarp",
+        "gyarados",
+        "togepi",
+        "hoppip",
+        "qwilfish"
+      ]
+    },
+    {
+      "type": "route",
+      "name": "Resort Gorgeous",
+      "encounters": [
+        "psyduck",
+        "tentacool",
+        "tentacruel",
+        "horsea",
+        "seadra",
+        "magikarp",
+        "gyarados",
+        "hoppip",
+        "qwilfish"
+      ]
+    },
+    {
+      "type": "route",
+      "name": "Lost Cave",
+      "encounters": [
+        "zubat",
+        "golbat",
+        "gastly",
+        "haunter",
+        "murkrow"
+      ]
     },
     {
       "type": "route",
