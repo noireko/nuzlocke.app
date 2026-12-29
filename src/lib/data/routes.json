@@ -26539,11 +26539,127 @@
     },
     {
       "type": "route",
-      "name": "Two Island"
+      "name": "Treasure Beach",
+      "encounters": [
+        "spearow",
+        "fearow",
+        "meowth",
+        "persian",
+        "psyduck",
+        "tentacool",
+        "tentacruel",
+        "tangela",
+        "horsea",
+        "seadra",
+        "magikarp",
+        "gyarados"
+      ]
     },
     {
       "type": "route",
-      "name": "Three Island"
+      "name": "Kindle Road",
+      "encounters": [
+        "spearow",
+        "fearow",
+        "meowth",
+        "persian",
+        "psyduck",
+        "tentacool",
+        "tentacruel",
+        "geodude",
+        "graveler",
+        "ponyta",
+        "rapidash",
+        "horsea",
+        "seadra",
+        "magikarp",
+        "gyarados"
+      ]
+    },
+    {
+      "type": "route",
+      "name": "Mt. Ember",
+      "encounters": [
+        "spearow",
+        "fearow",
+        "machop",
+        "machoke",
+        "geodude",
+        "graveler",
+        "ponyta",
+        "rapidash",
+        "moltres",
+        "slugma",
+        "magcargo"
+      ]
+    },
+    {
+      "type": "route",
+      "name": "Cape Brink",
+      "encounters": [
+        "spearow",
+        "fearow",
+        "oddish",
+        "gloom",
+        "meowth",
+        "persian",
+        "psyduck",
+        "golduck",
+        "poliwag",
+        "poliwhirl",
+        "goldeen",
+        "magikarp",
+        "gyarados"
+      ]
+    },
+    {
+      "type": "route",
+      "name": "Three Isle Port",
+      "encounters": [
+        "dunsparce"
+      ]
+    },
+    {
+      "type": "route",
+      "name": "Bond Bridge",
+      "encounters": [
+        "pidgey",
+        "pidgeotto",
+        "oddish",
+        "gloom",
+        "venonat",
+        "meowth",
+        "persian",
+        "psyduck",
+        "tentacool",
+        "tentacruel",
+        "horsea",
+        "seadra",
+        "magikarp",
+        "gyarados"
+      ]
+    },
+    {
+      "type": "route",
+      "name": "Berry Forest",
+      "encounters": [
+        "pidgey",
+        "pidgeotto",
+        "oddish",
+        "gloom",
+        "venonat",
+        "venomoth",
+        "psyduck",
+        "golduck",
+        "poliwag",
+        "drowzee",
+        "hypno",
+        "exeggcute",
+        "goldeen",
+        "seaking",
+        "magikarp",
+        "gyarados"
+      ]
     },
     {
       "type": "route",
