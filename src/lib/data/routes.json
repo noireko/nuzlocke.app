@@ -26889,11 +26889,157 @@
     },
     {
       "type": "route",
-      "name": "Six Island"
+      "name": "Water Path",
+      "encounters": [
+        "spearow",
+        "fearow",
+        "oddish",
+        "gloom",
+        "meowth",
+        "persian",
+        "psyduck",
+        "tentacool",
+        "tentacruel",
+        "horsea",
+        "seadra",
+        "magikarp",
+        "gyarados",
+        "sentret",
+        "qwilfish"
+      ]
     },
     {
       "type": "route",
-      "name": "Seven Island"
+      "name": "Ruin Valley",
+      "encounters": [
+        "spearow",
+        "fearow",
+        "meowth",
+        "persian",
+        "psyduck",
+        "poliwag",
+        "poliwhirl",
+        "goldeen",
+        "magikarp",
+        "gyarados",
+        "natu",
+        "yanma",
+        "wooper",
+        "wobbuffet"
+      ]
+    },
+    {
+      "type": "route",
+      "name": "Green Path",
+      "encounters": [
+        "psyduck",
+        "tentacool",
+        "tentacruel",
+        "horsea",
+        "seadra",
+        "magikarp",
+        "gyarados",
+        "qwilfish"
+      ]
+    },
+    {
+      "type": "route",
+      "name": "Pattern Bush",
+      "encounters": [
+        "caterpie",
+        "metapod",
+        "weedle",
+        "kakuna",
+        "ledyba",
+        "spinarak",
+        "heracross"
+      ]
+    },
+    {
+      "type": "route",
+      "name": "Outcast Island",
+      "encounters": [
+        "psyduck",
+        "tentacool",
+        "tentacruel",
+        "horsea",
+        "seadra",
+        "magikarp",
+        "gyarados",
+        "qwilfish"
+      ]
+    },
+    {
+      "type": "route",
+      "name": "Altering Cave",
+      "encounters": [
+        "zubat"
+      ]
+    },
+    {
+      "type": "route",
+      "name": "Trainer Tower",
+      "encounters": [
+        "psyduck",
+        "tentacool",
+        "tentacruel",
+        "horsea",
+        "seadra",
+        "magikarp",
+        "gyarados",
+        "qwilfish"
+      ]
+    },
+    {
+      "type": "route",
+      "name": "Canyon Entrance",
+      "encounters": [
+        "spearow",
+        "fearow",
+        "meowth",
+        "persian",
+        "psyduck",
+        "sentret",
+        "phanpy"
+      ]
+    },
+    {
+      "type": "route",
+      "name": "Sevault Canyon",
+      "encounters": [
+        "fearow",
+        "meowth",
+        "persian",
+        "geodude",
+        "graveler",
+        "onix",
+        "cubone",
+        "marowak",
+        "skarmory",
+        "phanpy",
+        "larvitar"
+      ]
+    },
+    {
+      "type": "route",
+      "name": "Tanoby Ruins",
+      "encounters": [
+        "psyduck",
+        "tentacool",
+        "tentacruel",
+        "horsea",
+        "seadra",
+        "magikarp",
+        "gyarados",
+        "qwilfish"
+      ]
+    },
+    {
+      "type": "route",
+      "name": "Tanoby Chambers",
+      "encounters": [
+        "unown"
+      ]
     },
     {
       "type": "route",
