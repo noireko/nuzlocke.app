@@ -26109,6 +26109,7 @@
       "encounters": [
         "psyduck",
         "tentacool",
+        "farfetchd",
         "shellder",
         "krabby",
         "horsea",
@@ -26278,7 +26279,8 @@
       "name": "Saffron City",
       "encounters": [
         "hitmonlee",
-        "hitmonchan"
+        "hitmonchan",
+        "lapras"
       ]
     },
     {
@@ -26427,6 +26429,7 @@
         "magnemite",
         "magneton",
         "voltorb",
+        "electrode",
         "electabuzz",
         "zapdos"
       ]
@@ -26475,6 +26478,9 @@
       "type": "route",
       "name": "Cinnabar Island",
       "encounters": [
+        "seel",
+        "electrode",
+        "tangela",
         "omanyte",
         "kabuto",
         "aerodactyl"
