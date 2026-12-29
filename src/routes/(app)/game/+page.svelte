@@ -61,6 +61,24 @@
     if (route) return route
     const res = await fetch(`/api/route/${gen}.json`)
     route = await res.json()
+
+    if (gen === 'fr') {
+      // Older saves can have a catch under an island name with no town encounter.
+      // Keep that slot next to the new areas without guessing the original location.
+      const [saved] = readdata()
+      const oldSlots = {
+        'Two Island': 'Cape Brink',
+        'Three Island': 'Three Isle Port',
+        'Six Island': 'Water Path',
+        'Seven Island': 'Trainer Tower'
+      }
+      for (const [name, firstArea] of Object.entries(oldSlots)) {
+        if (!saved[name]?.pokemon) continue
+        const index = route.findIndex((entry) => entry.name === firstArea)
+        if (index !== -1) route.splice(index, 0, { type: 'route', name })
+      }
+    }
+
     return route
   }
 
