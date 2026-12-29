@@ -25954,7 +25954,7 @@
         "weedle",
         "pidgey",
         "rattata",
-        "mrmime"
+        "mr-mime"
       ]
     },
     {
@@ -25981,8 +25981,8 @@
       "encounters": [
         "pidgey",
         "spearow",
-        "nidoranf",
-        "nidoranm",
+        "nidoran-f",
+        "nidoran-m",
         "jigglypuff",
         "mankey"
       ]
@@ -26083,7 +26083,7 @@
       "name": "Route 5",
       "encounters": [
         "pidgey",
-        "nidoranf",
+        "nidoran-f",
         "oddish",
         "meowth"
       ]
@@ -26354,8 +26354,8 @@
       "type": "route",
       "name": "Safari Zone",
       "encounters": [
-        "nidoranf",
-        "nidoranm",
+        "nidoran-f",
+        "nidoran-m",
         "nidorino",
         "venonat",
         "venomoth",
