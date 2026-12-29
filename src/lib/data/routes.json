@@ -26241,8 +26241,13 @@
       "name": "Celadon City",
       "encounters": [
         "clefairy",
+        "psyduck",
         "abra",
+        "grimer",
+        "koffing",
         "scyther",
+        "magikarp",
+        "eevee",
         "porygon",
         "dratini"
       ]
