@@ -95684,8 +95684,8 @@
       "encounters": [
         "rattata",
         "spearow",
-        "nidoranf",
-        "nidoranm",
+        "nidoran-f",
+        "nidoran-m",
         "mankey",
         "poliwag",
         "poliwhirl",
@@ -95706,9 +95706,9 @@
       "encounters": [
         "pidgey",
         "rattata",
-        "nidoranf",
-        "nidoranm",
-        "mrmime"
+        "nidoran-f",
+        "nidoran-m",
+        "mr-mime"
       ]
     },
     {
@@ -95753,6 +95753,7 @@
       "type": "route",
       "name": "Mt. Moon",
       "encounters": [
+        "sandshrew",
         "clefairy",
         "zubat",
         "paras",
@@ -95770,7 +95771,20 @@
       "type": "route",
       "name": "Cerulean City",
       "encounters": [
-        "bulbasaur"
+        "bulbasaur",
+        "poliwag",
+        "goldeen",
+        "seaking",
+        "magikarp"
+      ]
+    },
+    {
+      "type": "route",
+      "name": "Cerulean Gym",
+      "encounters": [
+        "poliwag",
+        "goldeen",
+        "magikarp"
       ]
     },
     {
@@ -95851,6 +95865,18 @@
       "type": "route",
       "name": "Vermillion City",
       "encounters": [
+        "squirtle",
+        "poliwag",
+        "tentacool",
+        "horsea",
+        "goldeen",
+        "magikarp"
+      ]
+    },
+    {
+      "type": "route",
+      "name": "Vermilion Harbor",
+      "encounters": [
         "poliwag",
         "tentacool",
         "shellder",
@@ -95906,9 +95932,9 @@
         "raticate",
         "spearow",
         "fearow",
-        "nidoranf",
+        "nidoran-f",
         "nidorina",
-        "nidoranm",
+        "nidoran-m",
         "nidorino"
       ]
     },
@@ -95918,8 +95944,8 @@
       "encounters": [
         "rattata",
         "raticate",
-        "nidoranf",
-        "nidoranm",
+        "nidoran-f",
+        "nidoran-m",
         "poliwag",
         "machop",
         "magnemite",
@@ -95999,9 +96025,13 @@
       "encounters": [
         "vulpix",
         "wigglytuff",
+        "poliwag",
         "abra",
+        "goldeen",
         "scyther",
         "pinsir",
+        "magikarp",
+        "eevee",
         "porygon"
       ]
     },
@@ -96045,7 +96075,8 @@
       "name": "Saffron City",
       "encounters": [
         "hitmonlee",
-        "hitmonchan"
+        "hitmonchan",
+        "lapras"
       ]
     },
     {
@@ -96141,19 +96172,27 @@
       "type": "route",
       "name": "Safari Zone",
       "encounters": [
-        "nidoranf",
-        "nidoranm",
+        "nidoran-f",
+        "nidorina",
+        "nidoran-m",
         "nidorino",
+        "paras",
+        "parasect",
         "poliwag",
         "exeggcute",
         "cubone",
         "marowak",
+        "rhyhorn",
+        "chansey",
         "tangela",
+        "kangaskhan",
         "goldeen",
+        "scyther",
         "pinsir",
         "tauros",
         "magikarp",
-        "dratini"
+        "dratini",
+        "dragonair"
       ]
     },
     {
@@ -96212,6 +96251,7 @@
         "grimer",
         "muk",
         "voltorb",
+        "electrode",
         "zapdos"
       ]
     },
@@ -96247,6 +96287,8 @@
         "golbat",
         "poliwag",
         "tentacool",
+        "slowpoke",
+        "slowbro",
         "seel",
         "dewgong",
         "krabby",
@@ -96261,16 +96303,26 @@
       "type": "route",
       "name": "Cinnabar Island",
       "encounters": [
+        "poliwag",
+        "tentacool",
         "dewgong",
         "muk",
-        "rhydon"
+        "rhydon",
+        "goldeen",
+        "staryu",
+        "magikarp",
+        "omanyte",
+        "kabuto",
+        "aerodactyl"
       ]
     },
     {
       "type": "route",
       "name": "Pokémon Mansion",
       "encounters": [
+        "rattata",
         "raticate",
+        "growlithe",
         "grimer",
         "muk",
         "ditto"
@@ -96325,11 +96377,13 @@
       "type": "route",
       "name": "Victory Road",
       "encounters": [
+        "zubat",
         "golbat",
         "machoke",
         "geodude",
         "graveler",
-        "onix"
+        "onix",
+        "moltres"
       ]
     },
     {
@@ -96378,8 +96432,13 @@
       "type": "route",
       "name": "Cerulean Cave",
       "encounters": [
+        "sandslash",
         "golbat",
+        "gloom",
+        "parasect",
+        "venomoth",
         "poliwag",
+        "weepinbell",
         "graveler",
         "lickitung",
         "rhyhorn",
