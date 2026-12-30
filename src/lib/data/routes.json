@@ -48984,8 +48984,8 @@
       "encounters": [
         "rattata",
         "spearow",
-        "nidoranf",
-        "nidoranm",
+        "nidoran-f",
+        "nidoran-m",
         "poliwag",
         "goldeen",
         "magikarp"
@@ -49005,7 +49005,7 @@
         "weedle",
         "pidgey",
         "rattata",
-        "mrmime"
+        "mr-mime"
       ]
     },
     {
@@ -49059,7 +49059,23 @@
       "type": "route",
       "name": "Cerulean City",
       "encounters": [
-        "jynx"
+        "psyduck",
+        "poliwag",
+        "krabby",
+        "goldeen",
+        "jynx",
+        "magikarp"
+      ]
+    },
+    {
+      "type": "route",
+      "name": "Cerulean Gym",
+      "encounters": [
+        "psyduck",
+        "poliwag",
+        "krabby",
+        "goldeen",
+        "magikarp"
       ]
     },
     {
@@ -49115,7 +49131,7 @@
       "name": "Route 5",
       "encounters": [
         "pidgey",
-        "nidoranf",
+        "nidoran-f",
         "oddish",
         "mankey"
       ]
@@ -49137,6 +49153,18 @@
     {
       "type": "route",
       "name": "Vermillion City",
+      "encounters": [
+        "poliwag",
+        "farfetchd",
+        "shellder",
+        "krabby",
+        "goldeen",
+        "magikarp"
+      ]
+    },
+    {
+      "type": "route",
+      "name": "Vermilion Harbor",
       "encounters": [
         "poliwag",
         "shellder",
@@ -49266,8 +49294,14 @@
       "encounters": [
         "nidorina",
         "clefairy",
+        "poliwag",
+        "poliwhirl",
         "abra",
+        "slowpoke",
+        "goldeen",
         "scyther",
+        "magikarp",
+        "eevee",
         "porygon",
         "dratini"
       ]
@@ -49298,7 +49332,8 @@
       "name": "Saffron City",
       "encounters": [
         "hitmonlee",
-        "hitmonchan"
+        "hitmonchan",
+        "lapras"
       ]
     },
     {
@@ -49386,9 +49421,12 @@
       "type": "route",
       "name": "Safari Zone",
       "encounters": [
-        "nidoranf",
-        "nidoranm",
+        "nidoran-f",
+        "nidorina",
+        "nidoran-m",
         "nidorino",
+        "paras",
+        "parasect",
         "venonat",
         "venomoth",
         "psyduck",
@@ -49397,8 +49435,11 @@
         "doduo",
         "krabby",
         "exeggcute",
+        "rhyhorn",
+        "chansey",
         "kangaskhan",
         "goldeen",
+        "scyther",
         "tauros",
         "magikarp",
         "dratini"
@@ -49452,6 +49493,7 @@
         "magnemite",
         "magneton",
         "voltorb",
+        "electrode",
         "electabuzz",
         "zapdos"
       ]
@@ -49486,13 +49528,18 @@
       "type": "route",
       "name": "Seafoam Islands",
       "encounters": [
+        "zubat",
         "golbat",
+        "psyduck",
+        "golduck",
         "poliwag",
         "slowpoke",
         "slowbro",
         "seel",
+        "dewgong",
         "shellder",
         "horsea",
+        "seadra",
         "goldeen",
         "staryu",
         "magikarp",
@@ -49503,9 +49550,18 @@
       "type": "route",
       "name": "Cinnabar Island",
       "encounters": [
+        "poliwag",
         "seel",
+        "shellder",
         "electrode",
-        "tangela"
+        "tangela",
+        "horsea",
+        "goldeen",
+        "staryu",
+        "magikarp",
+        "omanyte",
+        "kabuto",
+        "aerodactyl"
       ]
     },
     {
@@ -49581,7 +49637,9 @@
         "machoke",
         "geodude",
         "graveler",
-        "onix"
+        "onix",
+        "marowak",
+        "moltres"
       ]
     },
     {
@@ -49632,9 +49690,16 @@
       "encounters": [
         "arbok",
         "raichu",
+        "wigglytuff",
+        "golbat",
         "parasect",
+        "venomoth",
         "poliwag",
+        "kadabra",
         "slowbro",
+        "magneton",
+        "dodrio",
+        "hypno",
         "kingler",
         "electrode",
         "marowak",
