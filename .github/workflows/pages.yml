@@ -24,8 +24,8 @@ jobs:
         with:
           node-version: 24
           package-manager-cache: false
-      - name: Check FireRed encounters
-        run: node --test src/lib/data/fire-red.test.mjs
+      - name: Check encounter data
+        run: node --test src/lib/data/*.test.mjs
       - name: Install locked dependencies
         run: |
           # Use the integrity-checked snapshot from the lockfile, not the latest sprites branch.
